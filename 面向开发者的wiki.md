@@ -4,7 +4,7 @@ Welcome to the Typora-Theme-Night-CodeLight wiki!
 
 首先，视频版教程请浏览我的B站视频：
 
-<https://>
+<https://www.bilibili.com/video/BV1Th411y7bS>
 
 如果您想对我们这个项目作出贡献，请认真查看此wiki。
 
